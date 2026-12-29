@@ -1,0 +1,5 @@
+customer_segment,customers,avg_recency_days,avg_frequency,avg_clv_usd,total_clv_usd,campaign_accept_pct,clv_share_pct
+VIP,422,11.01,23.29,3535.78,1492100.51,56.16,50.76
+Loyal,845,25.76,11.03,1186.74,1002799.1,45.09,34.11
+Promising,1034,42.21,4.03,325.76,336835.09,18.09,11.46
+At-Risk,699,184.56,2.52,154.18,107774.66,8.3,3.67

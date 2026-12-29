@@ -1,0 +1,12 @@
+{
+  "rows": 3000,
+  "columns": 16,
+  "missing_values": 0,
+  "vip_clv_share_pct": 50.76,
+  "vip_mean_clv_usd": 3535.78,
+  "at_risk_mean_clv_usd": 154.18,
+  "omnichannel_mean_clv_usd": 1702.53,
+  "single_channel_mean_clv_usd": 300.15,
+  "omnichannel_mannwhitney_p": 0.0,
+  "overall_campaign_accept_pct": 28.77
+}
